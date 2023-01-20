@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="sv">
+    <!-- Laboration 1 DT100G - Author-->
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Visitkortskapare</title>
+</head>
+<body>
+<div id="page1">
+    <h2>Beställ ditt visitkort här:</h2>
+    <p>
+        Företag <input type="text" id="company" >
+    </p>
+    <p>
+        Efternamn <input type="text" id="lastname" >
+    </p> 
+    <p>
+        Förnamn <input type="text" id="firstname" >
+    </p>
+    <p>
+        Titel <input type="text" id="title" >
+    </p>
+    <p>
+        Telefon <input type="text" id="phone" >
+    </p>
+    <p>
+        E-post <input type="text" id="email" >
+    </p>
+    <p>
+        Bakgrundsfärg <input type="text" id="bg_color" >
+    </p>
+    <p>
+        Textfärg <input type="text" id="txt_color" >
+    </p>
+    <p>
+        Typsnitt <input type="text" id="font" >
+    </p>
+        <input type="button" id="reset" value="Nollställ" >
+        <input type="button" id="print" value="Skriv Ut" >
+    </div>
+<div id="page2">
+    <p>Page 2</p>
+    <p id="inp_comp" ></p>
+</div>
+<script>
+document.addEventListener("DOMContentLoaded", function(){
+    document.getElementById("page2").style.display = "none";
+
+    document.getElementById("print").addEventListener("click", function(){
+        document.getElementById("page1").style.display = "none";
+        document.getElementById("page2").style.display = "block";
+    })
+})
+
+</script>
+</body>
+</html>

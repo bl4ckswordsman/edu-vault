@@ -1,22 +1,29 @@
 #page1{
     background-color:aqua;
-    width: 340px;
-    height: 400px;
+    width: fit-content;
+    height: fit-content;
     border-radius: 10px;
-    border-style: hidden;
-    border-left: 200px;
 }
 label{
     position: relative;
-    left: 5px;
+
+    margin-left: 10px;
+    margin-right: 60px;
+
+}
+#buttons{
+    text-align: center;
 }
 input[type="button"]{
-    display:list-item;
-    margin: auto;
+    margin: 10px;
 }
+
 input[type="text"],[type="tel"],[type="email"]{
-    display: inline-block;
-    position: absolute;
-    left: 140px;
+    float: right;
+    margin-right: 10px;
+}
+select{
+    margin-right: 100px;
+
 }
 

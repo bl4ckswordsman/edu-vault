@@ -2,7 +2,35 @@
     background-color:aqua;
     width: fit-content;
     height: fit-content;
-    border-radius: 10px;
+    
+}
+#page2{
+    border-radius: 8px;
+    width: fit-content;
+    height: fit-content;
+    min-width: 350px;
+
+    /*padding: 10px;*/
+}
+#comp2, #lname2, #fname2, #title2, #phone2, #email2, #ph_tag, #em_tag{
+    margin-left: 10px;
+    margin-right: 10px;
+}
+#comp2{
+    /*font-weight: bold;*/
+    font-size: xx-large;
+    /*margin-bottom: 0px;*/
+    margin-right: 20px;
+}
+#fname2, #ph_tag, #em_tag{
+    float: left;
+}
+#title2, #em_tag, #email2{
+    font-size: small;
+}
+#em_tag, #email2{
+    padding-bottom: 10px;
+
 }
 label{
     position: relative;
@@ -15,7 +43,7 @@ label{
     text-align: center;
 }
 input[type="button"]{
-    margin: 10px;
+    margin-bottom: 10px;
 }
 
 input[type="text"],[type="tel"],[type="email"]{
@@ -23,7 +51,7 @@ input[type="text"],[type="tel"],[type="email"]{
     margin-right: 10px;
 }
 select{
-    margin-right: 100px;
-
+   position: absolute;
+   left: 146px;
 }
 

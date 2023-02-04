@@ -1,6 +1,6 @@
 document.addEventListener("DOMContentLoaded", function(){
     document.getElementById("page2").style.display = "none";
-    function clear_fields(){    //clear fields and sett default values
+    function clear_fields(){    //clear fields and set default values
         company.value="";
         lastname.value="";
         firstname.value="";

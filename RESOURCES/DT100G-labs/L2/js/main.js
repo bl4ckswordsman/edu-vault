@@ -103,18 +103,6 @@ document.addEventListener("DOMContentLoaded", function(){
         console.log("DESCR::::"+e.target.dl);
         console.log("DESCR222::::"+(e.target).getAttribute('descr'));
 
-        var channelDescr;
-        let url2 = baseURL + "channels/" + channelid + "?format=json";
-        fetch(url2, {method: 'GET'})
-            .then(response => response.text())
-            .then(data => {
-                var jsonData = JSON.parse( data );
-                channelDescr = jsonData?.channel?.tagline;
-                //console.log(JSON.stringify(channelDescr))
-            })
-            .catch(error => {
-                console.log('There was an error: '+error);
-            });
 
 
         let playSuffix = "playlists/rightnow?format=json&channelid=";
@@ -123,30 +111,8 @@ document.addEventListener("DOMContentLoaded", function(){
             .then(response => response.text())
             .then(data => {
                 var jsonData = JSON.parse( data );
-                /*let obj = jsonData.playlist.previoussong.title;
-                let obj2 = jsonData.playlist.channel.name;
-                let obj3 = jsonData.playlist.channel.name;*/
-
-                /*let nextSong = "";
-                if (JSON.stringify(jsonData?.playlist?.song)==='{}'){
-                    nextSong = "(Otillgänglig information)";
-                    console.log("NOOOOOOOOO INFOOOOO");
-                } else {
-                    nextSong = jsonData?.playlist?.song?.title;
-                }*/
 
 
-
-
-
-
-                /*if (JSON.stringify(jsonData.playlist.song.title) == "undefined"){
-                    nextSong = "Otillgänglig";
-                } else {nextSong = jsonData.playlist.song.title; }*/
-
-                //console.log("PREV:::"+JSON.stringify(obj));
-                //console.log("NEXT:::"+JSON.stringify(obj2));
-                //console.log("NEXT:::"+JSON.stringify(obj3));
                 document.getElementById("info").innerHTML =  "<article <p><h2>"+jsonData.playlist.channel.name+"</h2><h1>"+(e.target).getAttribute('descr')+"</h1></p>  </article>" + "<p> Previous song:  "+jsonData?.playlist?.previoussong?.artist+" - "+jsonData?.playlist?.previoussong?.title+" " +
                     "<br> Next song:  "+jsonData?.playlist?.song?.artist+" - "+jsonData?.playlist?.song?.title+"</p>";
             })

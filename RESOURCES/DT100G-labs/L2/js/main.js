@@ -21,7 +21,7 @@ document.addEventListener("DOMContentLoaded", function(){
             for(var i=0; i < jsonData.channels.length; i++){
 
                 document.getElementById("mainnavlist").innerHTML +=  "<li id='"+jsonData.channels[i].id+"' descr='"+jsonData.channels[i].tagline+"'>" +
-                    "<img id='img_" + jsonData.channels[i].id + "' src='" + jsonData.channels[i].image + "'width='30' height='30'>"
+                    "<img id='img_"  + jsonData.channels[i].id  + "' descr='"+jsonData.channels[i].tagline+"' src='" + jsonData.channels[i].image + "'width='30' height='30'>"
 
                     +jsonData.channels[i].name+"</li>";
 

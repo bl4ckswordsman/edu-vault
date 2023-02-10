@@ -1,27 +1,27 @@
-#page1{
-    background-color:aqua;
-    width: fit-content;
-    height: fit-content;
-    padding: 2%;
+#page1 {
+  background-color: aqua;
+  width: fit-content;
+  height: fit-content;
+  padding: 2%;
 }
-label{
-    width: 15ch;
-    float: left;
+label {
+  width: 15ch;
+  float: left;
 }
-#buttons{
-    text-align: center;
+#buttons {
+  text-align: center;
 }
-#page2{
-    border-radius: 8px;
-    width: fit-content;
-    height: fit-content;
-    min-width: 300px;
-    padding: 3%;
+#page2 {
+  border-radius: 8px;
+  width: fit-content;
+  height: fit-content;
+  min-width: 300px;
+  padding: 3%;
 }
-#comp2{
-    font-size: xx-large;
+#comp2 {
+  font-size: xx-large;
 }
-#fname2, #ph_tag, #em_tag{
-    float: left;
-    margin-right: 2%;
+#fname2, #ph_tag, #em_tag {
+  float: left;
+  margin-right: 2%;
 }

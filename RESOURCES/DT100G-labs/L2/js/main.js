@@ -28,7 +28,7 @@ document.addEventListener("DOMContentLoaded", function () {
             }
         })
         .catch(error => {
-            alert('There was an error ' + error);
+            alert("There was an error " + error);
         });
 
     //
@@ -57,7 +57,7 @@ document.addEventListener("DOMContentLoaded", function () {
                 }
             })
             .catch(error => {
-                alert('There was an error: ' + error);
+                alert("There was an error: " + error);
             });
     })
 
@@ -71,7 +71,7 @@ document.addEventListener("DOMContentLoaded", function () {
             audioObj.onerror = reject;                      // on error, reject
             audioObj.src = url;
         }).catch(error => {
-            alert('Error playing audio stream: ' + error);
+            alert("Error playing audio stream: " + error);
         });
     }
 
@@ -112,10 +112,12 @@ document.addEventListener("DOMContentLoaded", function () {
                 document.getElementById("info").innerHTML = "<article <p><h2>" + jsonData.playlist.channel.name +
                     "</h2><h1>" + (e.target).getAttribute('descr') + "</h1></p>  </article>" + "<p> Previous song:  " +
                     jsonData?.playlist?.previoussong?.artist + " - " + jsonData?.playlist?.previoussong?.title + " " +
-                    "<br> Next song:  " + jsonData?.playlist?.song?.artist + " - " + jsonData?.playlist?.song?.title + "</p>";
+                    "<br> Next song:  " +
+                    jsonData?.playlist?.song?.artist + " - " +
+                    jsonData?.playlist?.song?.title + "</p>";
             })
             .catch(error => {
-                alert('There was an error: ' + error);
+                alert("There was an error: " + error);
             });
     })
 

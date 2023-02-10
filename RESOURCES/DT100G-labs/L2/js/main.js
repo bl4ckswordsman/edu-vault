@@ -3,7 +3,7 @@
 
 "use strict";
 
-var baseURL = "https://api.sr.se/api/v2/";
+let baseURL = "https://api.sr.se/api/v2/";
 //
 // Wait for DOM to load
 document.addEventListener("DOMContentLoaded", function () {
@@ -13,8 +13,8 @@ document.addEventListener("DOMContentLoaded", function () {
     fetch(url, {method: 'GET'})
         .then(response => response.text())
         .then(data => {
-            var jsonData = JSON.parse(data);
-            for (var i = 0; i < jsonData.channels.length; i++) {
+            let jsonData = JSON.parse(data);
+            for (let i = 0; i < jsonData.channels.length; i++) {
                 // Add channel id, description/tagline, image and name to a li element, and add that element to
                 //  mainavlist's innerHTML
                 document.getElementById("mainnavlist").innerHTML += "<li id='" + jsonData?.channels[i]?.id +
@@ -34,7 +34,7 @@ document.addEventListener("DOMContentLoaded", function () {
     //
     // Create eventlistener for click on search program
     document.getElementById('searchbutton').addEventListener("click", function (e) {
-        var channelid = document.getElementById("searchProgram").value;
+        let channelid = document.getElementById("searchProgram").value;
 
         let tableauSuffix = "scheduledepisodes?format=json&channelid=";
         let playURL = baseURL + tableauSuffix + channelid;
@@ -43,12 +43,12 @@ document.addEventListener("DOMContentLoaded", function () {
         fetch(playURL, {method: 'GET'})
             .then(response => response.text())
             .then(data => {
-                var jsonData = JSON.parse(data);
-                for (var i = 0; i < jsonData.schedule.length; i++) {
+                let jsonData = JSON.parse(data);
+                for (let i = 0; i < jsonData.schedule.length; i++) {
                     // Reformat the starttimeutc JSON data
-                    var jsonDate = jsonData?.schedule[i]?.starttimeutc;
-                    var timeInMs = jsonDate?.match(/\d+/)[0];
-                    var date = new Date(parseInt(timeInMs));
+                    let jsonDate = jsonData?.schedule[i]?.starttimeutc;
+                    let timeInMs = jsonDate?.match(/\d+/)[0];
+                    let date = new Date(parseInt(timeInMs));
 
 
                     // Add title, description and start time to an arcticle element and add that element to "info"
@@ -88,9 +88,9 @@ document.addEventListener("DOMContentLoaded", function () {
             return;         // ignore clicks on other irrelevant elements
         }
 
-        var audioBaseURL = "http://sverigesradio.se/topsy/direkt/srapi/";
-        var audioFormat = ".mp3";
-        var url = audioBaseURL + channelid + audioFormat;
+        let audioBaseURL = "http://sverigesradio.se/topsy/direkt/srapi/";
+        let audioFormat = ".mp3";
+        let url = audioBaseURL + channelid + audioFormat;
 
         if (!audio.paused) {                    // Check if audio is already playing
             audio.pause();
@@ -106,7 +106,7 @@ document.addEventListener("DOMContentLoaded", function () {
         fetch(playURL, {method: 'GET'})
             .then(response => response.text())
             .then(data => {
-                var jsonData = JSON.parse(data);
+                let jsonData = JSON.parse(data);
 
                 // Add playlist data to info's innerHTML
                 document.getElementById("info").innerHTML = "<article <p><h2>" + jsonData.playlist.channel.name +

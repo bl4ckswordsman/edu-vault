@@ -4,13 +4,16 @@
   height: fit-content;
   padding: 2%;
 }
+
 label {
   width: 15ch;
   float: left;
 }
+
 #buttons {
   text-align: center;
 }
+
 #page2 {
   border-radius: 8px;
   width: fit-content;
@@ -18,9 +21,11 @@ label {
   min-width: 300px;
   padding: 3%;
 }
+
 #comp2 {
   font-size: xx-large;
 }
+
 #fname2, #ph_tag, #em_tag {
   float: left;
   margin-right: 2%;

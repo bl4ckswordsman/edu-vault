@@ -18,8 +18,8 @@ document.addEventListener("DOMContentLoaded", function () {
                 // Add channel id, description/tagline, image and name to a li element, and add that element to
                 //  mainavlist's innerHTML
                 document.getElementById("mainnavlist").innerHTML += "<li id='" + jsonData?.channels[i]?.id +
-                    "' descr='" + jsonData?.channels[i]?.tagline + "'>" + "<img id='img_" + jsonData?.channels[i]?.id +
-                    "' descr='" + jsonData?.channels[i]?.tagline + "' src='" + jsonData?.channels[i]?.image + "'width='30' height='30'>"
+                    "' alt='" + jsonData?.channels[i]?.tagline + "'>" + "<img id='img_" + jsonData?.channels[i]?.id +
+                    "' alt='" + jsonData?.channels[i]?.tagline + "' src='" + jsonData?.channels[i]?.image + "'width='30' height='30'>"
                     + jsonData?.channels[i]?.name + "</li>";
 
                 // Add channel id and name to an option in searchProgram
@@ -79,9 +79,9 @@ document.addEventListener("DOMContentLoaded", function () {
     // Create eventlistener for clicks on dynamically created list of channels in mainnavlist
     document.getElementById('mainnavlist').addEventListener("click", function (e) {
         let channelid;
-        if (e.target.tagName == "LI") {
+        if (e.target.tagName === "LI") {
             channelid = e.target.id;
-        } else if (e.target.tagName == "IMG") {         // If the click target is an image, remove the "img_" part
+        } else if (e.target.tagName === "IMG") {         // If the click target is an image, remove the "img_" part
             let tempId = channelid = e.target.id;       //  from the image id string so that audio playback succeeds as
             channelid = tempId.slice(4);                //  it would if the click target was a li element
         } else {
@@ -110,7 +110,7 @@ document.addEventListener("DOMContentLoaded", function () {
 
                 // Add playlist data to info's innerHTML
                 document.getElementById("info").innerHTML = "<article <p><h2>" + jsonData.playlist.channel.name +
-                    "</h2><h1>" + (e.target).getAttribute('descr') + "</h1></p>  </article>" + "<p> Previous song:  " +
+                    "</h2><h1>" + (e.target).getAttribute('alt') + "</h1></p>  </article>" + "<p> Previous song:  " +
                     jsonData?.playlist?.previoussong?.artist + " - " + jsonData?.playlist?.previoussong?.title + " " +
                     "<br> Next song:  " +
                     jsonData?.playlist?.song?.artist + " - " +

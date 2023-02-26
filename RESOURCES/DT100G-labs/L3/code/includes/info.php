@@ -11,4 +11,11 @@ if(isset($_REQUEST["leave"])){
     header("Location: ../login.php");
     exit;
 }
-    include $_SERVER['DOCUMENT_ROOT'] . '/includes/header.php'; ?>
+include $_SERVER['DOCUMENT_ROOT'] . '/includes/header.php';
+include $_SERVER['DOCUMENT_ROOT'] . '/includes/user_info.php'; ?>
+    <body>
+    <?php display_info(); ?>
+    </body>
+<?php
+include("logout.php");
+include("footer.php");

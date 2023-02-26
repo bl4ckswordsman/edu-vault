@@ -19,22 +19,21 @@ include("includes/header.php");
 <p>Det här är startsidan.</p>
     <ol>
         <li>Har du tidigare erfarenhet av utveckling med PHP?<br>
-            <em>Skriv ditt svar här</em></li>
+            <em>Nej.</em></li>
         <li>Hur har du valt att strukturera upp dina filer och kataloger?<br>
-            <em>Skriv ditt svar här</em></li>
+            <em>Jag har inspirerats av guiden, med uppdelning i kataloger såsom "/includes".</em></li>
         <li>Har du följt guiden, eller skapat på egen hand?<br>
-            <em>Skriv ditt svar här</em></li>
+            <em>Jag följde främst guiden.</em></li>
         <li>Har du gjort några förbättringar eller vidareutvecklingar av guiden (om du följt denna)?<br>
-            <em>Skriv ditt svar här</em></li><li>
+            <em>Jag har ändrat lite text och lagt till fler element och filer.</em></li><li>
             Vilken utvecklingsmiljö har du använt för uppgiften (Editor, webbserver etcetera)?<br>
-            <em>Skriv ditt svar här</em>
+            <em>Jag använder PhpStorm och XAMPP.</em>
         </li>
         <li>Har något varit svårt med denna uppgift?<br>
-            <em>Skriv ditt svar här</em></li>
+            <em>Hantering av sökvägar i flera olika filer och flera katalogsnivåer var lite klurigt.</em></li>
     </ol>
 
 
 <?php
-
 include("includes/logout.php");
 include("includes/footer.php");

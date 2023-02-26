@@ -21,16 +21,19 @@ if(isset($_REQUEST["go"])){
     <meta charset="UTF-8">
     <meta http-equiv="X-UA-Compatible" content="IE=edge">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="/css/style.css" type="text/css">
     <title>Document</title>
 </head>
 <body>
 <form id="formid" method="post" action="<?=$_SERVER['PHP_SELF'];?>">
-    Användare:
-    <input type="text" name="user" id="user" autocomplete="off" placeholder="Ange användarnamn" >
-    <br>
-    Lösenord:
-    <input type="password" name="pass" id="pass" placeholder="Ange lösenord" >
-    <br>
+    <div>
+        <label for="user">Användare:</label>
+        <input type="text" name="user" id="user" autocomplete="off" placeholder="Ange användarnamn" >
+    </div>
+    <div>
+        <label for="pass">Lösenord:</label>
+        <input type="password" name="pass" id="pass" placeholder="Ange lösenord" >
+    </div>
     <input type="submit" name="go" id="go" >
 </form>
 

@@ -14,3 +14,7 @@ if(isset($_REQUEST["leave"])){
 include $_SERVER['DOCUMENT_ROOT'] . '/includes/header.php'; ?>
 <h2>Om sidan</h2>
 <p>Om sidan.</p>
+
+<?php
+include("logout.php");
+include("footer.php");

@@ -12,6 +12,6 @@
 [Labb2 (studenter.miun.se)](http://example.com/dt100g/labb2/sr.html)
 
 ## Labb3
-[Labb3 (github.io)](https://bl4ckswordsman.github.io/DT100G_Labs/L2/code/index.php)
+[Labb3 (github.io)](https://bl4ckswordsman.github.io/DT100G_Labs/L3/code/index.php)
 
-[Labb2 (studenter.miun.se)](http://example.com/dt100g/labb3/index.php)
+[Labb3 (studenter.miun.se)](http://example.com/dt100g/labb3/index.php)

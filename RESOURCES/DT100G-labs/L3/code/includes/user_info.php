@@ -2,7 +2,7 @@
 function display_info(){
     $date = date("Y-m-d H:i:s");
     $ip = $_SERVER['REMOTE_ADDR'];
-    $path = $_SERVER['SCRIPT_FILENAME'];
+    $path = $_SERVER['SCRIPT_NAME'];
     $user_agent = $_SERVER['HTTP_USER_AGENT'];
     $day_of_week = date('l');
 

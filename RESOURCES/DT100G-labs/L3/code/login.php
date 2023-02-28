@@ -1,14 +1,10 @@
 <?php
-ini_set('display_errors', 1);
-ini_set('display_startup_errors', 1);
-error_reporting(E_ALL);
-
 session_start();
 
-if(isset($_REQUEST["go"])){
+if (isset($_REQUEST["go"])) {
     $anvandare = $_REQUEST["user"];
     $losen = $_REQUEST["pass"];
-    if($anvandare == "test" && $losen == "123"){
+    if ($anvandare == "test" && $losen == "123") {
         $_SESSION["valid_user"] = session_id();
         header("Location: index.php");
         exit();
@@ -25,23 +21,23 @@ if(isset($_REQUEST["go"])){
     <title>Document</title>
 </head>
 <body>
-<form id="formid" method="post" action="<?=$_SERVER['PHP_SELF'];?>">
+<form id="formid" method="post" action="<?= $_SERVER['PHP_SELF']; ?>">
     <div>
         <label for="user">Användare:</label>
-        <input type="text" name="user" id="user" autocomplete="off" placeholder="Ange användarnamn" >
+        <input type="text" name="user" id="user" autocomplete="off" placeholder="Ange användarnamn">
     </div>
     <div>
         <label for="pass">Lösenord:</label>
-        <input type="password" name="pass" id="pass" placeholder="Ange lösenord" >
+        <input type="password" name="pass" id="pass" placeholder="Ange lösenord">
     </div>
-    <input type="submit" name="go" id="go" >
+    <input type="submit" name="go" id="go">
 </form>
 
 <script>
     //
     // Create eventlistener for 'formid' submit to check for empty fields
     document.getElementById("formid").addEventListener("submit", (e) => {
-        if(document.getElementById("user").value == "" || document.getElementById("pass").value == ""){
+        if (document.getElementById("user").value == "" || document.getElementById("pass").value == "") {
             e.preventDefault();
             return false;
         }

@@ -8,7 +8,7 @@ function display_info(){
 
     echo "<ul>";
     echo "<li>Datum/klockslag: $date";
-    if($day_of_week == 'Friday'){
+    if ($day_of_week == 'Friday') {
         echo " - Äntligen fredag! </li>";
     } else {
         echo "</li>";

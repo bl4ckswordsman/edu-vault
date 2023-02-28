@@ -1,5 +1,5 @@
 <?php include $_SERVER['DOCUMENT_ROOT'] . '/includes/config.php';
-include $_SERVER['DOCUMENT_ROOT'] . '/includes/sidebar.php';?>
+include $_SERVER['DOCUMENT_ROOT'] . '/includes/sidebar.php'; ?>
 <!DOCTYPE html>
 <html lang="sv">
 <head>
@@ -11,7 +11,7 @@ include $_SERVER['DOCUMENT_ROOT'] . '/includes/sidebar.php';?>
 <div id="container">
     <header id="mainheader">
         <h1>PHP Struktur</h1>
-        <?php include $_SERVER['DOCUMENT_ROOT'] . '/includes/mainmenu.php'; ?>
+        <?php include("includes/mainmenu.php");; ?>
     </header>
 
     <section id="leftcontent">

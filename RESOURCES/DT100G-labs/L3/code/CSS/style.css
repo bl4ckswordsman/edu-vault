@@ -10,10 +10,13 @@
     box-shadow: 0 0 10px rgba(0, 0, 0, 0.2);
     padding: 20px;
 }
-@media screen and (max-width: 480px) { /*Restyling label and input box on smaller screens.*/
+
+@media screen and (max-width: 480px) {
+    /*Restyling label and input box on smaller screens.*/
     #formid {
         width: 90%;
     }
+
     #formid label {
         display: block;
         margin-bottom: 10px;
@@ -24,12 +27,14 @@
         box-sizing: border-box;
     }
 }
+
 label {
     display: inline-block;
     width: 100px; /* set a fixed width */
     text-align: left; /* align text to the right */
     margin-right: 10px; /* add some right margin */
 }
+
 input[type="text"],
 input[type="password"] {
     display: inline-block;
@@ -39,26 +44,32 @@ input[type="password"] {
     border-radius: 4px;
     border: 1px solid #ccc;
 }
+
 #sidebar {
     position: fixed;
     right: 0;
     top: 0;
     margin: 1%;
 }
+
 #mainheader {
     margin-left: 0;
     padding-left: 0;
 }
+
 nav {
     margin-left: 0;
     padding-left: 0;
 }
+
 #mainheader, nav {
     padding-left: 0;
 }
+
 nav li:hover {
     transform: translateY(-5px);
 }
+
 nav li {
     display: inline-block;
     padding: 1% 4%;
@@ -67,7 +78,9 @@ nav li {
     margin-left: 0;
 
 }
-@media screen and (max-width: 600px) { /*Putting the sidebar on top when the screen is small and text overlaps.*/
+
+@media screen and (max-width: 600px) {
+    /*Putting the sidebar on top when the screen is small and text overlaps.*/
     #sidebar {
         position: static;
         max-width: 100%;

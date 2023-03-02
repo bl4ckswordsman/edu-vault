@@ -12,6 +12,11 @@
 [Labb2 (studenter.miun.se)](http://example.com/dt100g/labb2/sr.html)
 
 ## Labb3
-[Labb3 (github.io)](https://bl4ckswordsman.github.io/DT100G_Labs/L3/code/index.php)
-
+Labb3 (github.io) github.io lacks PHP support ❌
 [Labb3 (studenter.miun.se)](http://example.com/dt100g/labb3/index.php)
+
+## Labb4
+
+[Labb4.1 (studenter.miun.se)](http://example.com/dt100g/labb4/L4_1/)
+[Labb4.2 (studenter.miun.se)](http://example.com/dt100g/labb4/L4_1/)
+

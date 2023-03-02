@@ -11,6 +11,7 @@ if (isset($_REQUEST["leave"])) {
     header("Location: login.php");
     exit;
 }
+$page_title = "Information";
 include("includes/header.php");
 include("includes/user_info.php"); ?>
     <body>

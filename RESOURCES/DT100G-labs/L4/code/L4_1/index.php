@@ -15,7 +15,7 @@ spl_autoload_register(function ($class) {
 
 $gb = new Guestbook("", "");
 // read all posts from file
-$posts = $gb->read("includes/guests.data");
+$posts = $gb->read("../../../writeable/DT100G/L4_1/guests.data");
 
 // loop through posts and display them with delete buttons
 foreach ($posts as $index => $post) {

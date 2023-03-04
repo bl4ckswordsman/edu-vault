@@ -10,7 +10,7 @@ $index = $_GET["index"];
 $gb = new Guestbook("", "");
 
 // delete post from file
-$gb->delete($index, "guests.data");
+$gb->delete($index, "../../../../writeable/DT100G/L4_1/guests.data");
 
 // redirect to index page
 header("Location: ../index.php");

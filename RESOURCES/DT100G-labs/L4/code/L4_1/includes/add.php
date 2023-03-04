@@ -10,7 +10,7 @@ $message = $_POST["message"];
 $gb = new Guestbook($name, $message);
 
 // add post to file
-$gb->add("guests.data");
+$gb->add("../../../../writeable/DT100G/L4_1/guests.data");
 
 // redirect to index page
 header("Location: ../index.php");

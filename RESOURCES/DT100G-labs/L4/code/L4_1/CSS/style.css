@@ -1,27 +1,34 @@
+header {
+     background-color: #4169E1;
+     color: white;
+     padding-top: 1px;
+     padding-left: 10%;
+     width: 100%;
+     box-sizing: border-box;
+ }
+h1, h3, form {
+    font-family: optima, sans-serif;
+}
 #entries {
-    border: solid #ccc;
-    margin:10px;
-    padding:10px;
+    border: 1px solid #4169E1;
+    margin: 2% 4%;
+    padding: 10px;
+    border-radius: 4px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    transition: all 0.2s ease-in-out;
+    max-width: 400px;
+}
+#entries:hover {
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.5);
+    background-color: rgba(0, 0, 0, 0.01);;
 }
 
 body {
     margin: 0;
 }
 
-header {
-    background-color: #4169E1;
-    color: white;
-    padding-top: 1px;
-    padding-left: 10px;
-    width: 100%;
-    box-sizing: border-box;
-}
-h1, form {
-    font-family: optima, sans-serif;
-}
-
 div {
-    margin-left: 10px;
+    margin-left: 10%;
 }
 
 #messageform {
@@ -29,8 +36,8 @@ div {
     box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
     border: 1px solid #ccc;
     padding: 20px;
-    max-width: fit-content;
-
+    min-width: fit-content;
+    margin-right: 60%;
     display: flex;
     flex-direction: column;
     align-items: flex-start;
@@ -42,10 +49,30 @@ div {
 }
 
 #name, #msg {
-    width: 300px;
+    width: 400px;
 }
 
 #mainfooter {
     font-size: small;
 }
+
+a.delete-link {
+    width: 24px;
+    height: 29px;
+    background-image: url(../images/delete.png);
+    background-size: 100%;
+    border: 1px solid rgba(255, 0, 0, .3);
+    border-radius: 2%;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.4);
+    float: right;
+}
+
+a.delete-link:hover {
+    border: 1px solid rgba(255, 0, 0, 1);
+    cursor: pointer;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.5);
+    transition: all 0.1s ease-in-out;
+}
+
+
 

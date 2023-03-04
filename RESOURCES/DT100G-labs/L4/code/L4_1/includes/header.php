@@ -1,7 +1,4 @@
 <?php include("includes/config.php");
-spl_autoload_register(function ($class) {
-    include 'classes/' . $class . '.class.php';
-});
 ?>
 <!DOCTYPE html>
 <html lang="sv">
@@ -15,4 +12,3 @@ spl_autoload_register(function ($class) {
     <h1>Visitors</h1>
 </header>
 <div id="container">
-    <section id="leftcontent">

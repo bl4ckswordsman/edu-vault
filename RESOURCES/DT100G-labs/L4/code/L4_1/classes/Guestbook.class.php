@@ -1,5 +1,4 @@
 <?php class Guestbook {
-// properties
     private $name;
     private $message;
     private $datetime;
@@ -33,7 +32,7 @@
             $posts = array();
         }
 // append new post to array
-        array_push($posts, $this);
+        $posts[] = $this;
 // write updated array to file
         file_put_contents($filename, serialize($posts));
     }

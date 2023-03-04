@@ -1,6 +1,7 @@
 <?php
-include_once("classes/Guestbook.class.php");
-
+spl_autoload_register(function ($class) {
+    include '../classes/' . $class . '.class.php';
+});
 // get form data
 $name = $_POST["name"];
 $message = $_POST["message"];
@@ -9,9 +10,8 @@ $message = $_POST["message"];
 $gb = new Guestbook($name, $message);
 
 // add post to file
-$gb->add("/~user/writeable/DT100G/L4_1/guests.data");
+$gb->add("guests.data");
 
 // redirect to index page
-header("Location: /~user/dt100g/labb4/L4_1/index.php");
+header("Location: ../index.php");
 exit();
-?>

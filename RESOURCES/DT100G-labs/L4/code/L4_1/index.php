@@ -1,9 +1,9 @@
 <?php
-include("includes/header.php");
+$page_title = "4.1";include("includes/header.php");
 spl_autoload_register(function ($class) {
     include 'classes/' . $class . '.class.php';
 });
-$page_title = "4.1"; ?>
+ ?>
 <h1>Guestbook</h1>
 <form id="messageform" action="includes/add.php" method="post">
     Name: <label for="name"></label><input type="text" id="name" name="name" required><br>

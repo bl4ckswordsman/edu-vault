@@ -18,7 +18,7 @@ Labb3 (github.io) github.io lacks PHP support ❌
 
 ## Labb4
 
-[Labb4.1 (studenter.miun.se)](http://example.com/dt100g/labb4/L4_1/)
+[Labb4.1 (serialized file) (studenter.miun.se)](http://example.com/dt100g/labb4/L4_1/)
 
-[Labb4.2 (studenter.miun.se)](http://example.com/dt100g/labb4/L4_1/)
+[Labb4.2 (mysql) (studenter.miun.se)](http://example.com/dt100g/labb4/L4_2/)
 

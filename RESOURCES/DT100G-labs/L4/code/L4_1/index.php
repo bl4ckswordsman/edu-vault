@@ -6,9 +6,9 @@ spl_autoload_register(function ($class) {
  ?>
 <h1>Guestbook</h1>
 <form id="messageform" action="includes/add.php" method="post">
-    Name: <label for="name"></label><input type="text" id="name" name="name" required><br>
-    Message: <label for="msg"></label><textarea id="msg" name="message" required></textarea><br>
-    <input type="submit" value="Post">
+    <label for="name" id="name_l">Name: </label><input type="text" id="name" name="name" required><br>
+    <label for="msg" id="msg_l">Message: </label><textarea id="msg" name="message" required></textarea><br>
+    <input id="send" type="submit" value="Post">
 </form>
 <h3>Messages: </h3>
 <?php

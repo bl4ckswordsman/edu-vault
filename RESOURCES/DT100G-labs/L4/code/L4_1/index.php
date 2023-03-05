@@ -21,7 +21,8 @@ $posts = $gb->read("../../../writeable/DT100G/L4_1/guests.data");
 foreach ($posts as $index => $post) {
     ?>
     <div id="entries" >
-        <a href="includes/delete.php?index=<?php echo urlencode($index); ?>" class="delete-link"></a>
+        <a href="includes/delete.php?index=<?php echo urlencode($index); ?>
+            " class="delete-link" onclick="return confirmDelete();"></a>
         <p>Name: <?php echo htmlspecialchars($post->getName()); ?></p>
         <p>Message: <?php echo htmlspecialchars($post->getMessage()); ?></p>
         <p>Date/Time: <?php echo htmlspecialchars($post->getDatetime()); ?></p>

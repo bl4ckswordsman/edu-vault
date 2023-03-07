@@ -6,7 +6,7 @@ try {
     echo "Connection failed: " . $e->getMessage();
     exit();
 }
-$page_title = "4.1";
+$page_title = "4.2";
 include("includes/header.php");
 spl_autoload_register(function ($class) {
     include 'classes/' . $class . '.class.php';

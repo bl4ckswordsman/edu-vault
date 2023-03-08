@@ -9,7 +9,7 @@ class Guestbook {
     public function __construct($name, $message, $datetime = null, $id = null) {
         $this->name = $name;
         $this->message = $message;
-        $this->datetime = $datetime ? $datetime : date("Y-m-d H:i:s");
+        $this->datetime = $datetime ?  : date("Y-m-d H:i:s");
         $this->id = $id;
     }
 

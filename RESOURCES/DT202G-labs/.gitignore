@@ -1,0 +1,34 @@
+# Visual Studio
+.vs/
+x64/
+Debug/
+Release/
+LAA off (debug)/
+*.exe
+*.pdb
+*.obj
+*.ilk
+*.ipch
+*.tlog
+*.suo
+*.user
+*.VC.db
+*.idb
+*.lastbuildstate
+*.recipe
+
+# Python / Virtualenv
+Scripts/
+Lib/
+Include/
+pyvenv.cfg
+__pycache__/
+*.pyc
+
+# JetBrains / IDE
+.idea/
+*.iml
+
+# Environment / Archives
+.env
+*.zip

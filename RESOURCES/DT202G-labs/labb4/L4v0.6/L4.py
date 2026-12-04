@@ -1,4 +1,3 @@
-# Author (user)
 # Labb4 v3 - DT202G
 import random
 import time

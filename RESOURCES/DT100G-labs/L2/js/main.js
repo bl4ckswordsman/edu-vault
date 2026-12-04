@@ -1,4 +1,4 @@
-/* Author: Author - DT100G MiUn */
+/* DT100G - Lab 2 */
 // noinspection SpellCheckingInspection
 
 "use strict";

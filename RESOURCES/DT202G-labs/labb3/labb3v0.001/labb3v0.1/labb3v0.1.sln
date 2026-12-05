@@ -1,0 +1,43 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.3.32929.385
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "labb3v0.1", "labb3v0.1.vcxproj", "{5C471335-9FAE-4820-ACBB-5FCFE35CC898}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|x64 = Debug|x64
+		Debug|x86 = Debug|x86
+		LAA off (debug)|x64 = LAA off (debug)|x64
+		LAA off (debug)|x86 = LAA off (debug)|x86
+		LAA on (debug)|x64 = LAA on (debug)|x64
+		LAA on (debug)|x86 = LAA on (debug)|x86
+		Release|x64 = Release|x64
+		Release|x86 = Release|x86
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{5C471335-9FAE-4820-ACBB-5FCFE35CC898}.Debug|x64.ActiveCfg = Debug|x64
+		{5C471335-9FAE-4820-ACBB-5FCFE35CC898}.Debug|x64.Build.0 = Debug|x64
+		{5C471335-9FAE-4820-ACBB-5FCFE35CC898}.Debug|x86.ActiveCfg = Debug|Win32
+		{5C471335-9FAE-4820-ACBB-5FCFE35CC898}.Debug|x86.Build.0 = Debug|Win32
+		{5C471335-9FAE-4820-ACBB-5FCFE35CC898}.LAA off (debug)|x64.ActiveCfg = LAA off (debug)|x64
+		{5C471335-9FAE-4820-ACBB-5FCFE35CC898}.LAA off (debug)|x64.Build.0 = LAA off (debug)|x64
+		{5C471335-9FAE-4820-ACBB-5FCFE35CC898}.LAA off (debug)|x86.ActiveCfg = LAA off (debug)|Win32
+		{5C471335-9FAE-4820-ACBB-5FCFE35CC898}.LAA off (debug)|x86.Build.0 = LAA off (debug)|Win32
+		{5C471335-9FAE-4820-ACBB-5FCFE35CC898}.LAA on (debug)|x64.ActiveCfg = LAA on (debug)|x64
+		{5C471335-9FAE-4820-ACBB-5FCFE35CC898}.LAA on (debug)|x64.Build.0 = LAA on (debug)|x64
+		{5C471335-9FAE-4820-ACBB-5FCFE35CC898}.LAA on (debug)|x86.ActiveCfg = LAA on (debug)|Win32
+		{5C471335-9FAE-4820-ACBB-5FCFE35CC898}.LAA on (debug)|x86.Build.0 = LAA on (debug)|Win32
+		{5C471335-9FAE-4820-ACBB-5FCFE35CC898}.Release|x64.ActiveCfg = Release|x64
+		{5C471335-9FAE-4820-ACBB-5FCFE35CC898}.Release|x64.Build.0 = Release|x64
+		{5C471335-9FAE-4820-ACBB-5FCFE35CC898}.Release|x86.ActiveCfg = Release|Win32
+		{5C471335-9FAE-4820-ACBB-5FCFE35CC898}.Release|x86.Build.0 = Release|Win32
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {3FD02A12-CF55-4757-AC05-7F24FC813FC5}
+	EndGlobalSection
+EndGlobal

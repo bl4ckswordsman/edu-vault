@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="sv">
+    <!-- Laboration 1 DT100G -->
+<head>
+    <link rel="stylesheet" href="style.css">
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Visitkortskapare</title>
+</head>
+<body>
+<div id="page1">
+    <h2>Beställ ditt visitkort här:</h2>
+    <p> <label>Företag</label> <input type="text" id="company" ></p>
+    <p> <label>Efternamn</label> <input type="text" id="lastname" ></p> 
+    <p> <label>Förnamn</label> <input type="text" id="firstname" ></p>
+    <p> <label>Titel</label> <input type="text" id="title" ></p>
+    <p> <label>Telefon</label><input type="tel" id="phone" ></p>
+    <p> <label>E-post</label> <input type="email" id="email" ></p>
+    <p> <label id="lab_bg_color">Bakgrundsfärg</label> <select name="bg_color" id="bg_color" >
+        <option value="#add8e6">Ljusblå</option>
+        <option value="#ffffe0">Ljusgul</option>
+        <option value="#FFFFFF">Vit</option>
+        <option value="#40e0d0">Turkos</option>
+    </select></p>
+    <p> <label id="lab_txt_color">Textfärg</label> <select name="txt_color" id="txt_color" >
+        <option value="#000000">Svart</option>
+        <option value="#0000FF">Blå</option>
+        <option value="#FF0000">Röd</option>
+        <option value="#006400">Mörkgrön</option>
+    </select></p>
+    <p> <label id="lab_font">Typsnitt</label> <select name="font" id="font" >
+        <option value="Verdana">Verdana</option>
+        <option value="Arial">Arial</option>
+        <option value="Tahoma">Tahoma</option>
+        <option value="Impact">Impact</option>
+    </select></p>
+    <div id="buttons">
+        <p> <input type="button" id="reset" value="Nollställ" >
+            <input type="button" id="print" value="Skriv Ut" ></p>
+    </div>
+</div>
+<div id="page2">
+    <div id="comp2" ><b></b></div>
+    <div id="fname2" ></div>
+    <div id="lname2" ></div>
+    <div id="title2" ></div> <br>
+    <div id="ph_tag">Tfn</div>
+    <div id="phone2" ></div>
+    <div id="em_tag">E-post:</div>
+    <div id="email2" ></div>
+</div>
+<script src="scripts.js"></script>
+</body>
+</html>

@@ -1,0 +1,7 @@
+.idea/
+*.iml
+*.xml
+*.zip
+.env
+L4/code/L4_2/includes/dbconfig.php
+L4/code/L4_1/includes/guests.data
